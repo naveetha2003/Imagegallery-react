@@ -1,0 +1,140 @@
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+nav{
+    background-color: palegreen;
+    padding: 20px;
+    color: black;
+}
+
+li,h1{
+    display: inline;
+}
+
+ul{
+    margin-left: 60%;
+    display: inline;
+}
+
+/* Step 10 Change the color of the a tag to grey
+ and adjust text decoration
+*/
+li {
+    color: red;
+    font-size: 16px;
+    text-decoration: none;
+}
+/* Step 11 use hover property with a tag to change 
+the color from grey to white
+*/
+
+/* Step 10 Go back to HTML */
+li:hover{
+    color: white;
+}
+
+/* Step 14 Select input tag and set width and padding*/
+input{
+    width: 70%;
+    padding: 10px;
+}
+
+/* Step 15 Select searchbar class and set text-align:center 
+and also set padding*/
+
+.searchbar {
+    text-align: center;
+    left: 50px;
+    padding: 30px;
+
+}
+
+/* Step 16 Go Back to HTML*/
+
+/* Step 22 target box class 
+fix display,border,width,alignment*/
+
+.box{
+   
+    text-align: center;
+    /* width: 220px;
+    height: 250px;
+    display: inline-block; */
+    
+    
+}
+
+/* Step 23 fix image width*/
+
+img{
+    width: 250px;
+    height: 300px;
+    object-fit: cover;
+}
+img {
+  transition: transform 0.5s ease; /* smooth effect */
+}
+
+img:hover {
+  transform: scale(1.1); /* zoom in */
+}
+
+/*Step 25 select products class and set alignment to center 
+and padding */
+.product{
+    text-align: center;
+    padding: 30px;
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 20px;
+    padding: 20px;
+    
+}
+.heading{
+    margin-top: 15px;
+}
+
+.para{
+    font-size: 20px;
+    margin-top: 10px;
+}
+
+/*Step 26 Go back to html */
+
+
+/*Step 29 Make about Text alignment center*/
+.about{
+    text-align: center;
+}
+
+/*Step 30 set pdding and width for p tag inside about*/
+/*Step 31 Go back to html*/
+.about p{
+    padding: 20px;
+    font-size: larger;
+}
+
+/*Step 36 select contact and set padding*/
+
+.contact{
+    padding: 20px;
+
+}
+
+.footer{
+    background-color:palegreen ;
+    color: black;
+    height: 200px;
+}
+.footer p{
+    margin-left: 30px;
+    margin-top: 20px;
+    font-size: 20px;
+}
+.desc{
+   padding-top: 30px;
+}
+    
